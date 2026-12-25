@@ -10,3 +10,5 @@ https://artimseminov-hue.github.io/stend-yarmarka/
 Сайт: https://artimseminov-hue.github.io/stend-yarmarka/yashiki/
 
 Печать: [yashik.pdf](yashiki/yashik.pdf)
+
+Чертежи: [yashik-chertezhi.pdf](yashiki/yashik-chertezhi.pdf)
