@@ -4,3 +4,9 @@
 https://artimseminov-hue.github.io/stend-yarmarka/
 
 Материалы, раскрой тканей и чертежи для печати: [stend-razmery.pdf](stend-razmery.pdf)
+
+## Простой ящик
+
+Сайт: https://artimseminov-hue.github.io/stend-yarmarka/yashiki/
+
+Печать: [yashik.pdf](yashiki/yashik.pdf)
